@@ -4,7 +4,7 @@ Sent from the user's WhatsApp (918056268635). One message per business, signed a
 
 | Date | Business | Phone | Preview | Status |
 |---|---|---|---|---|
-| 2026-12-17 | Pranav's Dental Care (Dr. Sudhakar), Velachery | 98418 74253 | /pranavs-dental-velachery/ | sent |
+| 2026-12-17 | Pranav's Dental Care (Dr. Sudhakar), Velachery | 98418 74253 | /pranavs-dental-velachery/ | sent, no reply yet (15:47) |
 | 2026-12-17 | Dentall Care (Dr. Senthil Kumaran), Adambakkam | 99410 04068 | /dentall-care-adambakkam/ | sent |
 | 2026-12-17 | Tooth Fairy Dental Care (Dr. Najumudeen), Velachery | 99943 73918 | /tooth-fairy-dental-velachery/ | sent |
 | 2026-12-17 | Thanvik Smile Care (Dr. Vinothini), Velachery | 90808 93176 | /thanvik-smile-care-velachery/ | sent |
