@@ -1,0 +1,36 @@
+{
+ "slug": "pranavs-dental-velachery", "theme": "dental",
+ "name": "Pranav's Dental Care", "short": "Pranav's Dental Care", "area": "Velachery",
+ "tagline": "Dental clinic in Velachery, Chennai",
+ "phone": "098418 74253",
+ "address": "Velachery Main Rd, Ram Nagar South, Velachery, Chennai 600042",
+ "rating": "4.9", "reviews_count": "176",
+ "headline": "Gentle, unhurried dental care <em>in Velachery</em>",
+ "intro": "Dr. Sudhakar and team explain every step, take the time you need, and look after you long after the treatment ends, for kids, adults and seniors alike.",
+ "services_title": "Complete care for the whole family",
+ "services_sub": "From your first check-up to straightening your child's teeth, with clear explanations and fair pricing.",
+ "services": [
+  {"icon": "🪥", "title": "Cleaning & check-ups", "text": "Scaling and polishing to remove tartar, with a full check-up and advice to keep your teeth healthy."},
+  {"icon": "😁", "title": "Aligners & braces", "text": "Teeth straightening for teens and adults, with the options and pros and cons explained before you decide."},
+  {"icon": "🧒", "title": "Kids' dentistry", "text": "A friendly, patient approach that puts children at ease and earns their trust."},
+  {"icon": "🦷", "title": "Root canal treatment", "text": "Treating the root cause of pain and infection to save your natural tooth."},
+  {"icon": "✨", "title": "Fillings & restorations", "text": "Tooth-coloured fillings that repair decay and blend in with your smile."},
+  {"icon": "🤝", "title": "Care for seniors", "text": "Unhurried treatment and clear explanations for elderly patients and their families."}
+ ],
+ "why": [
+  "Every step explained clearly before treatment",
+  "Patient doctors who never rush you",
+  "Reminders and on-time follow-up appointments",
+  "Support even long after your treatment",
+  "Affordable, transparent pricing",
+  "Walk-ins welcome, with short waiting times"
+ ],
+ "reviews": [
+  {"who": "selva arasu", "text": "Excellent dental care and very professional service. The doctor explained everything clearly and made my 85yrs old father feel comfortable throughout the treatment. Highly recommended!"},
+  {"who": "AJAY KUMAR ANANDAN", "text": "Dr Sudhakar is very knowledgeable and experienced. I had taken my kid for teeth straightening. The doctor explained to me clearly about the best sequence of treatment… He is also good with kids and puts them at ease."},
+  {"who": "Haripriya_K _3030", "text": "I had a fantastic experience with my aligner treatment. Even though I finished my treatment over a year ago, the doctor is still just as helpful today… It’s rare to find such top-notch post treatment support."},
+  {"who": "Harris Samuel", "text": "Technically very sound and good. Instructions are very clear and softly repeated. Dental team is very patient… Follow up appointments are in time and good reminders are given."},
+  {"who": "Premsankar M", "text": "I came specially from Maharashtra to consult the doctor for my dental problem, and I am very satisfied with the treatment and results."},
+  {"who": "Sridaraneesh Navendran", "text": "Dr. Sudhakar is very patient and explains everything patiently. The prices are also very affordable."}
+ ]
+}
