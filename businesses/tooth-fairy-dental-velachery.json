@@ -1,0 +1,82 @@
+{
+ "slug": "tooth-fairy-dental-velachery",
+ "theme": "dental",
+ "name": "Tooth Fairy Dental Care",
+ "short": "Tooth Fairy Dental Care",
+ "area": "Velachery",
+ "tagline": "Dental clinic in Velachery, Chennai",
+ "phone": "099943 73918",
+ "address": "18, Dhandeeswaram Nagar 10th Cross St, Velachery, Chennai 600042",
+ "rating": "4.8",
+ "reviews_count": "115",
+ "headline": "Families have trusted us <em>for over a decade</em>",
+ "intro": "Dr. Najumudeen takes the time to listen, explains every option clearly, and never rushes, in a clean, calm clinic where patients of every age feel at home.",
+ "services_title": "Gentle care for every smile",
+ "services_sub": "Routine check-ups to complex treatment, with on-time follow-ups and budget-friendly pricing.",
+ "services": [
+  {
+   "icon": "🦷",
+   "title": "Root canal treatment",
+   "text": "Smooth, painless root canal treatment with every step explained."
+  },
+  {
+   "icon": "👑",
+   "title": "Crowns & caps",
+   "text": "Crowns that fit perfectly and restore strength to damaged teeth."
+  },
+  {
+   "icon": "🔩",
+   "title": "Implants",
+   "text": "Replace missing or failing teeth with implants and new crowns."
+  },
+  {
+   "icon": "🪥",
+   "title": "Scaling & cleaning",
+   "text": "Unhurried cleaning, with tips on how to brush properly."
+  },
+  {
+   "icon": "🩹",
+   "title": "Extractions & surgery",
+   "text": "Painless surgery with real reassurance and aftercare."
+  },
+  {
+   "icon": "🤝",
+   "title": "Seniors & families",
+   "text": "A friendly, comfortable space for every generation."
+  }
+ ],
+ "why": [
+  "Every option explained before treatment",
+  "Patient doctors who never rush you",
+  "Clean, hygienic, modern clinic",
+  "On-time follow-ups and well-kept records",
+  "Budget-friendly treatment",
+  "Relaxing music during treatment"
+ ],
+ "reviews": [
+  {
+   "who": "shakir shakiel",
+   "text": "My family and I have been consulting Dr. Najmudden for a decade now. He is extremely professional and friendly. His consulting advice and the way he explains procedures are excellent."
+  },
+  {
+   "who": "Arun Seelan",
+   "text": "We recently visited Tooth Fairy Dental Care for root canal treatment and crown fixing for both me and my wife… The procedures were smooth, painless, and done with great care. Our crowns fit perfectly."
+  },
+  {
+   "who": "Ramcoomar GS",
+   "text": "At this Dental care your dental problems are attended to with utmost care… The post care (after any treatment) is excellent. I am 81 yrs old and you can trust my words."
+  },
+  {
+   "who": "suguna P",
+   "text": "I have been coming here for treatment for 2+ years and it truly feels like a comfortable, safe space. Dr. Najumudeen is so polite, approachable and takes time to address every concern with clear effective solutions."
+  },
+  {
+   "who": "Saranya M",
+   "text": "The process was slow and neat, he didn’t do it in hurry even though there were a lot of patients… Cost wise, this treatment was affordable. In the end we were taught how to brush our teeth properly."
+  },
+  {
+   "who": "Priyadarshini Venkatasamy",
+   "text": "Have been visiting the clinic for my crown fixing. The doctor makes us comfortable and the procedure is painless."
+  }
+ ]
+}

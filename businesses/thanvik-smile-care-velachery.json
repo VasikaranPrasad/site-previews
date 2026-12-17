@@ -1,0 +1,82 @@
+{
+ "slug": "thanvik-smile-care-velachery",
+ "theme": "dental",
+ "name": "Thanvik Smile Care",
+ "short": "Thanvik Smile Care",
+ "area": "Velachery",
+ "tagline": "Dental clinic in Velachery, Chennai",
+ "phone": "090808 93176",
+ "address": "No 19, Marudhupandi Salai, Kamarajapuram, Velachery, Chennai 600042",
+ "rating": "4.9",
+ "reviews_count": "55",
+ "headline": "Kind, careful dental care <em>for your whole family</em>",
+ "intro": "Dr. Vinothini makes even nervous patients feel at ease, explains every procedure, and follows up after treatment, at truly affordable prices.",
+ "services_title": "Everything your family needs",
+ "services_sub": "From routine check-ups to root canals, for children, parents and grandparents.",
+ "services": [
+  {
+   "icon": "🦷",
+   "title": "Root canal treatment",
+   "text": "Comfortable root canal treatment, even if you're nervous, plus aftercare to make sure all is well."
+  },
+  {
+   "icon": "👑",
+   "title": "Caps & crowns",
+   "text": "Strong, neat caps that last."
+  },
+  {
+   "icon": "🧒",
+   "title": "Kids' dentistry",
+   "text": "Gentle treatment for young children, including root canals when needed."
+  },
+  {
+   "icon": "🪥",
+   "title": "Check-ups & cleaning",
+   "text": "Routine care to keep your family's teeth healthy."
+  },
+  {
+   "icon": "✨",
+   "title": "Fillings",
+   "text": "Neat, precise work with a skilled, gentle touch."
+  },
+  {
+   "icon": "🤝",
+   "title": "Care for parents",
+   "text": "Reliable, friendly treatment for elders, from check-ups to complex procedures."
+  }
+ ],
+ "why": [
+  "Friendly, approachable doctor",
+  "Every procedure explained",
+  "Comfortable even for nervous patients",
+  "Aftercare follow-up",
+  "Affordable consultation fees",
+  "Neat, skilled work"
+ ],
+ "reviews": [
+  {
+   "who": "Anuradha Ganesh",
+   "text": "Thank you Doctor Vinodhini. I was really scared of my RCT but you made me feel very comfortable and had an absolute professional service. I really appreciate your after care treatment."
+  },
+  {
+   "who": "Manju Buddy",
+   "text": "Dr. Vinothini sis is very friendly and easily approachable. She is very kind and explained each and every procedure… Prices are really affordable."
+  },
+  {
+   "who": "Swathy Devi",
+   "text": "I'm very impressed with their level of care and service to my mother from routine check-ups to more complex procedures. I highly recommend to anyone in need of dental care."
+  },
+  {
+   "who": "Ezhilarasan M",
+   "text": "Very good doctor with affordable consult fee. My younger son 5 years old… this doctor treated the root canal and now he is good."
+  },
+  {
+   "who": "Aadhirai Gopinath",
+   "text": "Very neat work done by the doctor. She has extremely good hand skills and her distinctive touch is seen in her work which is highly commendable."
+  },
+  {
+   "who": "Lavanya Priya",
+   "text": "Doctor and staff are all are friendly and easy approachable and the treatment was good, I done with root canal treatment."
+  }
+ ]
+}

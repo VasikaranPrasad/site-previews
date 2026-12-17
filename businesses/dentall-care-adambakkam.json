@@ -1,0 +1,82 @@
+{
+ "slug": "dentall-care-adambakkam",
+ "theme": "dental",
+ "name": "Dentall Care Multi-speciality Dental Clinic",
+ "short": "Dentall Care",
+ "area": "Adambakkam",
+ "tagline": "Multi-speciality dental clinic in Adambakkam, Chennai",
+ "phone": "099410 04068",
+ "address": "No-43, Medavakkam Main Rd, Shanthi Nagar, Adambakkam, Chennai 600088",
+ "rating": "4.9",
+ "reviews_count": "245",
+ "headline": "Painless, professional dental care <em>in Adambakkam</em>",
+ "intro": "Dr. Senthil Kumaran and team explain your diagnosis and options clearly, use modern equipment, and keep treatment as comfortable as possible, at fair prices.",
+ "services_title": "Multi-speciality care under one roof",
+ "services_sub": "From a broken tooth to a full implant, with quick appointments and clear explanations.",
+ "services": [
+  {
+   "icon": "🦷",
+   "title": "Root canal treatment",
+   "text": "Careful root canal treatment with as little pain as possible, explained step by step."
+  },
+  {
+   "icon": "🔩",
+   "title": "Dental implants",
+   "text": "Replace missing teeth with natural-looking, long-lasting implants."
+  },
+  {
+   "icon": "👑",
+   "title": "Caps & crowns",
+   "text": "Restore broken or weak teeth with well-fitting caps and crowns."
+  },
+  {
+   "icon": "🩹",
+   "title": "Wisdom tooth removal",
+   "text": "Efficient, gentle extractions, with staff who help you relax."
+  },
+  {
+   "icon": "🚑",
+   "title": "Dental injuries",
+   "text": "Prompt care for fractured or injured teeth, including a quick prosthesis when needed."
+  },
+  {
+   "icon": "👨‍👩‍👧",
+   "title": "Family dentistry",
+   "text": "Check-ups and treatment for children and adults alike."
+  }
+ ],
+ "why": [
+  "Clear diagnosis and treatment options",
+  "Clean, modern, high-end equipment",
+  "Minimal-pain procedures",
+  "Quick appointments and short waits",
+  "Reasonable, transparent charges",
+  "Friendly, responsive staff"
+ ],
+ "reviews": [
+  {
+   "who": "Vinodh Kumar K R",
+   "text": "We consulted Dr. Senthil Kumaran, who was extremely calm, patient, and reassuring from the very beginning… Understanding the urgency of the case, he went the extra mile and arranged the required prosthesis within just two days."
+  },
+  {
+   "who": "JAYA LATHA",
+   "text": "My daughter had a good experience with Dentall Care. They have clean, high end equipments and experienced doctors which makes the process pain-free and less stressful. The price is also reasonable."
+  },
+  {
+   "who": "Sudarshan M.S",
+   "text": "It was a very good experience and the root canal and teeth removal surgeries had as minimal pain as possible. The doctors treat the patients in a very professional manner as well."
+  },
+  {
+   "who": "Shri Varshan",
+   "text": "This is where I got my wisdom tooth extracted, and it was done efficiently and pleasantly. The dentist and staff were friendly, explained everything to me, and helped me relax."
+  },
+  {
+   "who": "rishi kashyap",
+   "text": "Dr.senthil is a friendly doctor who takes time to clear doubts and i had a done cap fixing for broken tooth he has done a good treatment."
+  },
+  {
+   "who": "gowri shree",
+   "text": "Best place to get treated. I had my implant here, couldn’t ask for a better service and treatment."
+  }
+ ]
+}
